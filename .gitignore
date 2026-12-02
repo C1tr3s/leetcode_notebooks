@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 本地私有：进度表不进仓库
+进度表.ipynb
+
+# 公开范围只含写过的题，这道题写完再从这里删掉
+合并K个升序链表.ipynb
